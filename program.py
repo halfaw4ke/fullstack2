@@ -1,10 +1,12 @@
-def superfunction():
-    print('What an awesome print')
+# Яковлев Я.В.
+
+def my_superfunction():
+    print("What an awesome print!")
+
 
 def main():
-    print('My first git program')
-    print('And I change it every day')
-    print('Yaroslav Yakovlev IVT-PO-202B')
+    my_superfunction()
 
-if __name__ == '__main__':
+
+if __name__ == "__main__":
     main()
